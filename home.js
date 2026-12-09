@@ -70,6 +70,8 @@
   const physExDone = doneKeys.filter((k) => /^phys:ex:\d+:exercise-\d+$/.test(k)).length;
   const probDone = doneKeys.filter((k) => /^prob:chapter[1-8]\.html$/.test(k)).length;
   const probExDone = doneKeys.filter((k) => /^prob:ex:\d+:exercise-\d+$/.test(k)).length;
+  const coaDone = doneKeys.filter((k) => /^coa:chapter(?:[1-9]|10)\.html$/.test(k)).length;
+  const coaExDone = doneKeys.filter((k) => /^coa:ex:\d+:exercise-\d+$/.test(k)).length;
 
   const renderCardMeta = (el, doneCount, total, unit, exDone, exTotal, lastInfo, basePath) => {
     if (!el) return;
@@ -104,6 +106,11 @@
     document.querySelector('[data-course-meta="probability"]'),
     probDone, 8, '章', probExDone, 133,
     state.last.probability, '/university-physics-study/probability/'
+  );
+  renderCardMeta(
+    document.querySelector('[data-course-meta="coa"]'),
+    coaDone, 10, '章', coaExDone, 48,
+    state.last.coa, '/university-physics-study/coa/'
   );
 
   const starCount = Object.keys(state.starred || {}).length;
