@@ -76,6 +76,8 @@
   const dsaExDone = doneKeys.filter((k) => /^dsa:ex:\d+:exercise-\d+$/.test(k)).length;
   const dmDone = doneKeys.filter((k) => /^dm:chapter[1-8]\.html$/.test(k)).length;
   const dmExDone = doneKeys.filter((k) => /^dm:ex:\d+:exercise-\d+$/.test(k)).length;
+  const pyDone = doneKeys.filter((k) => /^py:chapter(?:[1-9]|10)\.html$/.test(k)).length;
+  const pyExDone = doneKeys.filter((k) => /^py:ex:\d+:exercise-\d+$/.test(k)).length;
 
   const renderCardMeta = (el, doneCount, total, unit, exDone, exTotal, lastInfo, basePath) => {
     if (!el) return;
@@ -125,6 +127,11 @@
     document.querySelector('[data-course-meta="dm"]'),
     dmDone, 8, '章', dmExDone, 56,
     state.last.dm, '/university-physics-study/dm/'
+  );
+  renderCardMeta(
+    document.querySelector('[data-course-meta="python"]'),
+    pyDone, 10, '章', pyExDone, 71,
+    state.last.python, '/university-physics-study/python/'
   );
 
   const starCount = Object.keys(state.starred || {}).length;
