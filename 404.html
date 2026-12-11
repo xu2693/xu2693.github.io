@@ -2,39 +2,51 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>找不到这个页面 · 自学讲义</title>
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <script src="/home-theme.js"></script>
+  <title>404 · xu2693</title>
   <style>
-    :root{color-scheme:light;--bg:#f7f7f2;--card:#fff;--ink:#172f3a;--muted:#5a6d73;--line:#d7e0dd;--accent:#245b60;--gold:#b8884c}
-    html[data-theme="sepia"]{color-scheme:light;--bg:#f3ecd8;--card:#faf5e8;--ink:#2c2419;--muted:#6b5d47;--line:#ded2b4;--accent:#285954;--gold:#9d6e32}
-    html[data-theme="dark"]{color-scheme:dark;--bg:#121a1e;--card:#1a252a;--ink:#e4ecea;--muted:#97abb0;--line:#2d3e45;--accent:#68b8bc;--gold:#d6a96c}
-    @media(prefers-color-scheme:dark){
-      html:not([data-theme]){color-scheme:dark;--bg:#121a1e;--card:#1a252a;--ink:#e4ecea;--muted:#97abb0;--line:#2d3e45;--accent:#68b8bc;--gold:#d6a96c}
+    :root {
+      color-scheme: light dark;
+      --bg: #fafaf8;
+      --ink: #2c3539;
+      --muted: #7b868c;
     }
-    body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 system-ui,"Microsoft YaHei",sans-serif;padding:24px 16px}
-    main{max-width:36rem;margin:clamp(1rem,8vh,5rem) auto;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:14px}
-    h1{line-height:1.3;margin-top:0;font-family:Georgia,"Songti SC",serif}
-    p{color:var(--muted)}
-    a{color:var(--accent);font-weight:600;text-decoration:none}
-    a:hover{text-decoration:underline}
-    li{margin:.65rem 0}
-    a:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px}
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121416;
+        --ink: #d4d9dc;
+        --muted: #8a959b;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 15px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0.12em;
+    }
+    main {
+      padding: 24px;
+      text-align: center;
+    }
+    a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+      padding-bottom: 2px;
+      margin-left: 10px;
+      font-size: 13px;
+    }
+    a:hover { color: var(--ink); }
   </style>
 </head>
 <body>
-<main>
-  <h1>找不到这个页面</h1>
-  <p>这个地址可能已过期或有拼写错误。回到课程目录，可以按章找到讲义和习题。</p>
-  <ul>
-    <li><a href="/">返回学习首页</a></li>
-    <li><a href="/university-physics-study/">大学物理目录</a></li>
-    <li><a href="/university-physics-study/probability/">概率论与数理统计目录</a></li>
-    <li><a href="/university-physics-study/coa/">计算机组成原理目录</a></li>
-  </ul>
-</main>
+  <main>404 <a href="/">xu2693</a></main>
 </body>
 </html>
